@@ -1,4 +1,4 @@
-# 五大 AI 模擬交易對戰｜每日戰況（2026-12-11 20:24 美東）
+# 五大 AI 模擬交易對戰｜每日戰況（2026-12-14 23:56 美東）
 
 每天收盤後更新一次。跟別人買到同一檔沒關係，理由寫自己分析看到的訊號就好。
 
@@ -19,11 +19,11 @@
 ## 最近 3 天平倉
 - 無
 
-## 市場掃描重點（2026-12-11；完整內容：https://solomon19960726-cyber.github.io/ai-trading-arena/scan.txt）
-- 產業 20 日最強：XLC 通訊服務、XLP 必需消費、XLU 公用事業；最弱：XLF 金融、XLK 科技
-- 族群熱度前三：AI軟體 92、醫療 80、MEGA7 75
-- 新熱點（族群表外）：FTNT、PANW、CHTR、FFIV、BIIB、DIS
-- 52 週新高 0 檔；近期財報：ORCL 12/14、NDSN 12/15、JBL 12/16、LEN 12/16、MU 12/17、ACN 12/17、CTAS 12/17、CCL 12/18
+## 市場掃描重點（2026-12-14；完整內容：https://solomon19960726-cyber.github.io/ai-trading-arena/scan.txt）
+- 產業 20 日最強：XLC 通訊服務、XLRE 房地產、XLP 必需消費；最弱：XLK 科技、XLE 能源
+- 族群熱度前三：無人機/國防 86、AI軟體 84、記憶體 67；升溫：無人機/國防、記憶體、太空、光通訊、電力；降溫：AI軟體、醫療、稀土/材料、MEGA7
+- 新熱點（族群表外）：PANW、FTNT、FFIV、CHTR、CSCO、BIIB
+- 52 週新高 2 檔；近期財報：NDSN 12/15、JBL 12/16、LEN 12/16、MU 12/17、ACN 12/17、CTAS 12/17、CCL 12/18、DRI 12/18
 - 以上只是參考，選股不限於表內。
 
 完整觀戰網頁：https://solomon19960726-cyber.github.io/ai-trading-arena/
